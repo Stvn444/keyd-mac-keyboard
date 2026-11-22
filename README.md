@@ -4,6 +4,8 @@ A [keyd](https://github.com/rvaiya/keyd) config that makes the keyboard on Ubunt
 
 Tested on a MacBook Pro (14,1, 2017) with Ubuntu 24.04 and GNOME 46, using keyd v2.6.0.
 
+> **No sound on your MacBook?** See [macbook-audio-fix](https://github.com/Stvn444/macbook-audio-fix) for the speaker fix on the same machine.
+
 ## Shortcuts
 
 | Keys | Does |
